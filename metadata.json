@@ -1,0 +1,6 @@
+{
+  "name": "CyberLab Workshop — 2-Day Practical Manual",
+  "description": "Student practical manual and interactive lab companion for Kali Linux, Ubuntu administration, packet analysis, defensive hardening, and controlled Metasploit vulnerability assessment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

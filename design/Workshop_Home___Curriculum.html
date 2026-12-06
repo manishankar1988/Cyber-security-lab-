@@ -1,0 +1,439 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workshop Home &amp; Curriculum — CyberLab Field Manual</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="58c4b9cbe6f255b8===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#B91C1C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFEDEA',
+        'on-primary-container': '#690005',
+        'secondary': '#006A61',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E0F7F4',
+        'on-secondary-container': '#003732',
+        'tertiary': '#00497F',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#EAF1FF',
+        'on-tertiary-container': '#001C37',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'surface': '#FAF9F6',
+        'on-surface': '#1C1917',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F4F2ED',
+        'surface-container': '#ECEAE4',
+        'surface-container-high': '#E2DFD7',
+        'on-surface-variant': '#57534E',
+        'outline': '#78716C',
+        'outline-variant': '#D6D3CD',
+        'terminal': '#18181B',
+        'on-terminal': '#F4F4F5',
+        'terminal-muted': '#A1A1AA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans"', 'sans-serif'],
+        'title': ['"IBM Plex Sans"', 'sans-serif'],
+        'body': ['"IBM Plex Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Sans"', 'sans-serif'],
+        'code': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'code-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'code-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared App Shell Header -->
+  <header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <a href="../workshop-home/WorkshopHome.html" class="flex items-center gap-gutter-sm text-on-surface">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-sm bg-primary text-on-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">terminal</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-on-surface leading-tight">CyberLab Workshop</span>
+            <span class="font-label text-label-sm text-on-surface-variant">2-Day Practical Manual</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xs ml-gutter-md">
+          <a href="../workshop-home/WorkshopHome.html" aria-current="page" class="px-gutter-md py-gutter-sm rounded-sm bg-primary-container text-on-primary-container font-label text-label-lg">
+            Curriculum
+          </a>
+          <a href="../experiment-lab/ExperimentLab.html" class="px-gutter-md py-gutter-sm rounded-sm text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            Experiment Lab
+          </a>
+          <a href="../command-reference/CommandReference.html" class="px-gutter-md py-gutter-sm rounded-sm text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            Command Reference
+          </a>
+          <a href="../lab-network-guide/LabNetworkGuide.html" class="px-gutter-md py-gutter-sm rounded-sm text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            Lab &amp; Network Setup
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: badge-status -->
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-gutter-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-container">
+          <span class="inline-block w-2 h-2 rounded-full bg-secondary" aria-hidden="true"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">Host-Only 192.168.56.0/24</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-lg flex flex-col gap-gutter-xl">
+
+    <!-- Workshop Hero & 3-VM Status Strip -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+      <div class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-sm py-0.5 rounded-full bg-surface-container text-on-surface border border-outline-variant tabular-nums">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">20 Experiments</span>
+            </span>
+            <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-1.5 px-gutter-sm py-0.5 rounded-full bg-primary-container text-on-primary-container">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Isolated VirtualBox Lab</span>
+            </span>
+          </div>
+
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+            Cybersecurity &amp; Penetration Testing Workshop
+          </h1>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+            Student practical manual for Kali Linux, Ubuntu administration, packet analysis, defensive hardening, and controlled vulnerability assessment using Metasploit Framework.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+          <!-- COMPONENT: button-primary -->
+          <a href="../experiment-lab/ExperimentLab.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm bg-primary text-on-primary hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Open Active Lab (Exp 10: Nmap)</span>
+          </a>
+
+          <!-- COMPONENT: button-secondary -->
+          <a href="../lab-network-guide/LabNetworkGuide.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-sm bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Verify VM Network</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- 3-VM Lab Bench Card -->
+      <aside class="lg:col-span-5 bg-surface-container-low border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-md text-on-surface">VirtualBox Lab Machines</h2>
+          <span class="font-label text-label-sm text-on-surface-variant tabular-nums">3 VMs • Host-Only</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-primary" aria-hidden="true"></span>
+              <div>
+                <p class="font-label text-label-lg text-on-surface">Machine 1: Kali Linux</p>
+                <p class="font-body text-label-sm text-on-surface-variant">Security testing machine (eth0 NAT + eth1 Host-only)</p>
+              </div>
+            </div>
+            <span class="font-code text-code-sm text-on-surface tabular-nums">192.168.56.104</span>
+          </div>
+
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-secondary" aria-hidden="true"></span>
+              <div>
+                <p class="font-label text-label-lg text-on-surface">Machine 2: Ubuntu</p>
+                <p class="font-body text-label-sm text-on-surface-variant">Target &amp; security administration (SSH, UFW, Lynis)</p>
+              </div>
+            </div>
+            <span class="font-code text-code-sm text-on-surface tabular-nums">192.168.56.105</span>
+          </div>
+
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-tertiary" aria-hidden="true"></span>
+              <div>
+                <p class="font-label text-label-lg text-on-surface">Machine 3: Metasploitable 2</p>
+                <p class="font-body text-label-sm text-on-surface-variant">Vulnerable training target (Adapter 1 Disabled)</p>
+              </div>
+            </div>
+            <span class="font-code text-code-sm text-on-surface tabular-nums">192.168.56.103</span>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+          <span class="font-label text-label-sm text-on-surface-variant">Workshop Progress</span>
+          <span id="progress-label" class="font-code text-code-sm text-on-surface tabular-nums">9 / 20 Completed</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Curriculum Filter Tabs & 20 Experiments Grid -->
+    <section class="flex flex-col gap-gutter-md">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md border-b border-outline-variant pb-gutter-sm">
+        <div role="tablist" aria-label="Workshop days" class="flex items-center gap-gutter-md">
+          <button role="tab" type="button" data-filter="all" aria-selected="true" class="day-tab px-gutter-sm py-gutter-xs border-b-2 border-primary text-primary font-label text-label-lg">
+            All 20 Experiments
+          </button>
+          <button role="tab" type="button" data-filter="day1" aria-selected="false" class="day-tab px-gutter-sm py-gutter-xs border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-label text-label-lg">
+            Day 1: Linux &amp; Network (1–12)
+          </button>
+          <button role="tab" type="button" data-filter="day2" aria-selected="false" class="day-tab px-gutter-sm py-gutter-xs border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-label text-label-lg">
+            Day 2: Assessment &amp; Defense (13–20)
+          </button>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <label for="tool-filter" class="font-label text-label-sm text-on-surface-variant">Filter by tool:</label>
+          <select id="tool-filter" class="rounded-sm border-outline-variant bg-surface-container-lowest font-body text-body-md text-on-surface py-1 px-gutter-sm focus:border-primary focus:ring-primary">
+            <option value="all">All Tools</option>
+            <option value="kali">Kali Basics &amp; Files</option>
+            <option value="network">Nmap, SSH &amp; Wireshark</option>
+            <option value="defense">Hashing, GPG, Logs &amp; UFW</option>
+            <option value="metasploit">Metasploit &amp; Lynis</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="experiments-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+        <!-- Populated by script with all 20 experiments from the manual -->
+      </div>
+    </section>
+
+    <!-- Final Group Challenge & Assessment Summary -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+      <article class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-primary uppercase">Section 3 • Final Group Challenge</span>
+          <h2 class="font-headline text-headline-md text-on-surface">Cybersecurity Investigator Assessment</h2>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+            Teams of 3–4 students assess an Ubuntu server suspected of unnecessary open ports and weak configurations: discover IP, scan with Nmap, capture traffic in Wireshark, inspect <span class="font-code text-code-sm">auth.log</span>, configure UFW rules, and submit a remediation report.
+          </p>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+          <div class="bg-surface-container-low rounded-sm p-gutter-sm">
+            <span class="font-label text-label-sm text-on-surface-variant block">Step 1–3</span>
+            <span class="font-label text-label-lg text-on-surface">Target &amp; Nmap</span>
+          </div>
+          <div class="bg-surface-container-low rounded-sm p-gutter-sm">
+            <span class="font-label text-label-sm text-on-surface-variant block">Step 4–6</span>
+            <span class="font-label text-label-lg text-on-surface">Wireshark &amp; Logs</span>
+          </div>
+          <div class="bg-surface-container-low rounded-sm p-gutter-sm">
+            <span class="font-label text-label-sm text-on-surface-variant block">Step 7–8</span>
+            <span class="font-label text-label-lg text-on-surface">UFW Hardening</span>
+          </div>
+          <div class="bg-surface-container-low rounded-sm p-gutter-sm">
+            <span class="font-label text-label-sm text-on-surface-variant block">Step 9–10</span>
+            <span class="font-label text-label-lg text-on-surface">Final Report</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="lg:col-span-5 bg-surface-container-lowest border border-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-md text-on-surface">Student Assessment Rubric</h2>
+          <span class="font-code text-code-sm text-primary tabular-nums">Total: 100 Marks</span>
+        </div>
+        <div class="grid grid-cols-2 gap-x-gutter-md gap-y-gutter-xs text-body-md">
+          <div class="flex justify-between border-b border-outline-variant py-1">
+            <span class="text-on-surface-variant">Linux commands</span>
+            <span class="font-code text-code-sm tabular-nums">15</span>
+          </div>
+          <div class="flex justify-between border-b border-outline-variant py-1">
+            <span class="text-on-surface-variant">Nmap scanning</span>
+            <span class="font-code text-code-sm tabular-nums">15</span>
+          </div>
+          <div class="flex justify-between border-b border-outline-variant py-1">
+            <span class="text-on-surface-variant">Wireshark analysis</span>
+            <span class="font-code text-code-sm tabular-nums">15</span>
+          </div>
+          <div class="flex justify-between border-b border-outline-variant py-1">
+            <span class="text-on-surface-variant">Metasploit lab</span>
+            <span class="font-code text-code-sm tabular-nums">15</span>
+          </div>
+          <div class="flex justify-between border-b border-outline-variant py-1">
+            <span class="text-on-surface-variant">Users &amp; permissions</span>
+            <span class="font-code text-code-sm tabular-nums">10</span>
+          </div>
+          <div class="flex justify-between border-b border-outline-variant py-1">
+            <span class="text-on-surface-variant">Network config</span>
+            <span class="font-code text-code-sm tabular-nums">10</span>
+          </div>
+          <div class="flex justify-between py-1">
+            <span class="text-on-surface-variant">Defensive security</span>
+            <span class="font-code text-code-sm tabular-nums">10</span>
+          </div>
+          <div class="flex justify-between py-1">
+            <span class="text-on-surface-variant">Group challenge</span>
+            <span class="font-code text-code-sm tabular-nums">10</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- Shared App Shell Footer -->
+  <footer class="bg-surface-container-low border-t border-outline-variant mt-auto">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+      <p class="font-body text-label-sm text-on-surface-variant">
+        <strong class="text-primary">Workshop Safety Requirement:</strong> Perform all scanning and Metasploit testing only inside the isolated Host-only VirtualBox lab.
+      </p>
+      <span class="font-code text-code-sm text-on-surface-variant">Kali Linux • Ubuntu • Metasploit Framework</span>
+    </div>
+  </footer>
+
+  <script>
+    const experiments = [
+      { id: 1, day: 'day1', cat: 'kali', title: 'Introduction to Kali Linux', tool: 'whoami, uname', aim: 'Explore Kali desktop, terminal, and system info commands.', done: true },
+      { id: 2, day: 'day1', cat: 'kali', title: 'Basic Linux Navigation', tool: 'pwd, ls, cd', aim: 'Navigate the Linux hierarchical file system (/etc, /var, /home).', done: true },
+      { id: 3, day: 'day1', cat: 'kali', title: 'Create, Edit, Copy & Delete', tool: 'mkdir, nano, cp', aim: 'Manage CyberLab directories, text files, and backups.', done: true },
+      { id: 4, day: 'day1', cat: 'kali', title: 'Linux User Management', tool: 'adduser, su, id', aim: 'Create student accounts, switch users, and assign sudo.', done: true },
+      { id: 5, day: 'day1', cat: 'kali', title: 'Linux File Permissions', tool: 'chmod, chown', aim: 'Configure 600, 644, and 755 access control modes.', done: true },
+      { id: 6, day: 'day1', cat: 'kali', title: 'Process & System Monitoring', tool: 'ps aux, top, df', aim: 'Inspect running PIDs, memory usage, and disk space.', done: true },
+      { id: 7, day: 'day1', cat: 'network', title: 'Network Config in Kali', tool: 'ip addr, ss, ping', aim: 'Inspect eth0/eth1 interfaces, routing table, and listening ports.', done: true },
+      { id: 8, day: 'day1', cat: 'network', title: 'Connect Kali and Ubuntu', tool: 'ip -br, ping', aim: 'Verify Host-only ICMP reachability between Kali and Ubuntu.', done: true },
+      { id: 9, day: 'day1', cat: 'network', title: 'Install & Configure SSH', tool: 'openssh, ssh', aim: 'Enable SSH on port 22 and administer Ubuntu remotely.', done: true },
+      { id: 10, day: 'day1', cat: 'network', title: 'Network Scanning with Nmap', tool: 'nmap -sV -sn', aim: 'Discover active hosts, open ports, and service versions.', active: true },
+      { id: 11, day: 'day1', cat: 'network', title: 'Packet Analysis with Wireshark', tool: 'wireshark', aim: 'Capture ICMP, DNS, and TCP 3-way handshake packets.', done: false },
+      { id: 12, day: 'day1', cat: 'network', title: 'Packet Capture with tcpdump', tool: 'tcpdump -w', aim: 'Capture CLI traffic to .pcap and inspect in Wireshark.', done: false },
+      { id: 13, day: 'day2', cat: 'defense', title: 'Password Hashing & Integrity', tool: 'sha256sum', aim: 'Generate SHA-256 digests and verify file checksums.', done: false },
+      { id: 14, day: 'day2', cat: 'defense', title: 'File Encryption using GPG', tool: 'gpg --symmetric', aim: 'Encrypt and decrypt sensitive files using AES-256.', done: false },
+      { id: 15, day: 'day2', cat: 'defense', title: 'Linux System Log Analysis', tool: 'journalctl, auth.log', aim: 'Trace SSH login events, timestamps, and source IPs.', done: false },
+      { id: 16, day: 'day2', cat: 'defense', title: 'Firewall Config using UFW', tool: 'ufw allow/deny', aim: 'Permit SSH (22/tcp) and block exposed ports on Ubuntu.', done: false },
+      { id: 17, day: 'day2', cat: 'metasploit', title: 'Intro to Metasploit Framework', tool: 'msfconsole', aim: 'Search modules, inspect info, and learn framework terms.', done: false },
+      { id: 18, day: 'day2', cat: 'metasploit', title: 'SSH Enumeration in Metasploit', tool: 'ssh_version', aim: 'Configure RHOSTS/RPORT and enumerate Ubuntu SSH.', done: false },
+      { id: 19, day: 'metasploit', title: 'Controlled Vulnerability Demo', cat: 'metasploit', tool: 'vsftpd_234_backdoor', aim: 'Test outdated vsftpd 2.3.4 on isolated Metasploitable 2.', done: false },
+      { id: 20, day: 'day2', cat: 'metasploit', title: 'Linux Security Audit (Lynis)', tool: 'lynis audit', aim: 'Run system hardening audit and review remediation tips.', done: false }
+    ];
+
+    const grid = document.getElementById('experiments-grid');
+    const dayTabs = document.querySelectorAll('.day-tab');
+    const toolFilter = document.getElementById('tool-filter');
+    let currentDay = 'all';
+    let currentTool = 'all';
+
+    function renderGrid() {
+      const filtered = experiments.filter(exp => {
+        const matchDay = currentDay === 'all' || exp.day === currentDay;
+        const matchTool = currentTool === 'all' || exp.cat === currentTool;
+        return matchDay && matchTool;
+      });
+
+      grid.innerHTML = filtered.map(exp => {
+        const dayLabel = exp.day === 'day1' ? 'Day 1' : 'Day 2';
+        const dayColor = exp.day === 'day1' ? 'text-primary' : 'text-secondary';
+        const statusBadge = exp.active
+          ? '<span class="px-gutter-sm py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">In Progress</span>'
+          : exp.done
+            ? '<span class="px-gutter-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Done</span>'
+            : '<span class="px-gutter-sm py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label text-label-sm">Pending</span>';
+
+        const cardBorder = exp.active ? 'border-primary' : 'border-outline-variant';
+
+        return `
+          <a href="../experiment-lab/ExperimentLab.html?exp=${exp.id}"
+             data-component-id="card-interactive"
+             data-component-type="card"
+             data-component-variant="interactive"
+             class="h-full bg-surface-container-lowest border ${cardBorder} rounded p-gutter-md flex flex-col justify-between gap-gutter-sm hover:border-primary transition-colors duration-state-change ease-state-change">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm ${dayColor} tabular-nums">${dayLabel} • Exp ${exp.id}</span>
+                ${statusBadge}
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">${exp.title}</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">${exp.aim}</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between">
+              <span data-design-text-token="code-sm" class="font-code text-code-sm text-on-surface-variant">${exp.tool}</span>
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">arrow_forward</span>
+            </footer>
+          </a>
+        `;
+      }).join('');
+    }
+
+    dayTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        currentDay = tab.dataset.filter;
+        dayTabs.forEach(t => {
+          const isSelected = t === tab;
+          t.setAttribute('aria-selected', isSelected);
+          t.classList.toggle('border-primary', isSelected);
+          t.classList.toggle('text-primary', isSelected);
+          t.classList.toggle('border-transparent', !isSelected);
+          t.classList.toggle('text-on-surface-variant', !isSelected);
+        });
+        renderGrid();
+      });
+    });
+
+    toolFilter.addEventListener('change', (e) => {
+      currentTool = e.target.value;
+      renderGrid();
+    });
+
+    renderGrid();
+  </script>
+
+
+</body></html>
